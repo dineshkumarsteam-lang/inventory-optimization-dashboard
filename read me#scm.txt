@@ -1,0 +1,26 @@
+# Inventory Optimization & Risk Analytics Dashboard
+
+## 📊 Overview
+This project focuses on optimizing inventory decisions using data-driven techniques.
+
+## 🔧 Tools Used
+- Excel (Modeling & calculations)
+- Python (Monte Carlo simulation)
+- Power BI (Dashboard visualization)
+
+## 📈 Features
+- EOQ, Safety Stock, Reorder Point calculation
+- Constraint-based ordering (MOQ, Budget, Capacity)
+- Stockout risk estimation using simulation
+- Interactive dashboard for decision-making
+
+## 📊 Key Insights
+- Average stockout risk ~1%
+- Excess inventory observed across most SKUs
+- Few SKUs require immediate replenishment
+- No blocked orders under current constraints
+
+## 📌 Files
+- Inventory_Model.xlsx → Core calculations
+- final_scm_data.csv → Final dataset
+- Dashboard.pbix → Power BI dashboard

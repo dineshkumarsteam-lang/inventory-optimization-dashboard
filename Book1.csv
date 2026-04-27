@@ -1,0 +1,26 @@
+SKU_ID,safety stock,REORDER point,inventory stock,order_trigger,EOQ,Predicted daily demand,Final order quantiy,stockout probability,Risk category,Order status,Inventory status
+SKU001,390,665,1834,No Order,669,69,0,0.00,Low,No Order,Excess
+SKU002,365,1549,2722,No Order,2346,91,0,0.00,Low,No Order,Excess
+SKU003,239,1421,2616,No Order,2441,91,0,0.00,Low,No Order,Excess
+SKU004,775,2138,5091,No Order,5205,91,0,0.00,Low,No Order,Excess
+SKU005,415,1157,2334,No Order,1749,124,0,0.00,Low,No Order,Excess
+SKU006,108,501,2344,No Order,1314,44,0,0.07,High,No Order,Excess
+SKU007,429,835,2820,No Order,5275,81,0,0.00,Low,No Order,Excess
+SKU008,503,1898,1433,Order Now,3454,116,3454,0.00,Low,Order,Shortage
+SKU009,194,682,3852,No Order,2140,61,0,0.07,High,No Order,Excess
+SKU010,760,2256,2174,Order Now,1020,100,1020,0.00,Low,Order,Shortage
+SKU011,647,1009,825,Order Now,1882,90,1882,0.00,Low,Order,Shortage
+SKU012,164,837,5554,No Order,5547,56,0,0.00,Low,No Order,Excess
+SKU013,584,896,844,Order Now,2064,62,1964,0.00,Low,Order,Shortage
+SKU014,400,1183,2289,No Order,3221,52,0,0.00,Low,No Order,Excess
+SKU015,273,793,2118,No Order,4520,58,0,0.01,Low,No Order,Excess
+SKU016,853,1730,1860,No Order,2343,88,0,0.00,Low,No Order,Excess
+SKU017,131,785,4252,No Order,5728,93,0,0.00,Low,No Order,Excess
+SKU018,306,1020,4115,No Order,1304,79,0,0.00,Low,No Order,Excess
+SKU019,382,640,5607,No Order,1932,65,0,0.00,Low,No Order,Excess
+SKU020,135,690,3000,No Order,2622,69,0,0.04,Medium,No Order,Excess
+SKU021,464,939,3072,No Order,4282,48,0,0.00,Low,No Order,Excess
+SKU022,476,1361,3244,No Order,2191,63,0,0.00,Low,No Order,Excess
+SKU023,662,2162,2322,No Order,1021,100,0,0.00,Low,No Order,Excess
+SKU024,156,662,4094,No Order,2890,72,0,0.05,Medium,No Order,Excess
+SKU025,324,649,3402,No Order,3086,81,0,0.00,Low,No Order,Excess
